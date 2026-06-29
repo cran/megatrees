@@ -2,7 +2,7 @@ Package: megatrees
 Type: Package
 Title: Subsets of Randomly Selected Phylogenies from Existing
         Mega-Phylogenies
-Version: 1.0.0
+Version: 1.0.1
 Authors@R: 
     c(person(given = "Daijiang",
              family = "Li",
@@ -19,12 +19,13 @@ License: MIT + file LICENSE
 Encoding: UTF-8
 LazyData: true
 LazyDataCompression: xz
-Suggests: piggyback, testthat (>= 3.0.0), dplyr, stringr
+Suggests: piggyback, testthat (>= 3.0.0), dplyr, stringr, rtrees
+Additional_repositories: https://daijiang.r-universe.dev
 Depends: R (>= 3.5), ape
 Config/testthat/edition: 3
 Config/roxygen2/version: 8.0.0
 NeedsCompilation: no
-Packaged: 2026-05-18 15:37:52 UTC; dli
+Packaged: 2026-06-29 09:14:48 UTC; dli
 Author: Daijiang Li [aut, cre]
 Repository: CRAN
-Date/Publication: 2026-05-22 09:20:08 UTC
+Date/Publication: 2026-06-29 13:10:02 UTC
